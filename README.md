@@ -69,6 +69,9 @@
 }
 ?>
 ```
+
+![Database](Database.png)
+
 ---
 
 **register.php - страница с формой регистрации**
